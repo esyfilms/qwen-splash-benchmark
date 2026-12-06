@@ -1,0 +1,1274 @@
+[
+  {
+    "id": "reason-gsm8k.jsonl:455",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.16053,
+    "prompt_tokens": 130,
+    "completion_tokens": 254
+  },
+  {
+    "id": "reason-bbh-logic5.json:60",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 12.15066,
+    "prompt_tokens": 183,
+    "completion_tokens": 513
+  },
+  {
+    "id": "reason-arc-0.json:MCAS_2005_5_25",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.47101,
+    "prompt_tokens": 78,
+    "completion_tokens": 202
+  },
+  {
+    "id": "reason-gsm8k.jsonl:569",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 2.61228,
+    "prompt_tokens": 124,
+    "completion_tokens": 112
+  },
+  {
+    "id": "reason-gsm8k.jsonl:221",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 3.31918,
+    "prompt_tokens": 118,
+    "completion_tokens": 151
+  },
+  {
+    "id": "reason-bbh-logic7.json:105",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 13.76264,
+    "prompt_tokens": 253,
+    "completion_tokens": 676
+  },
+  {
+    "id": "reason-bbh-logic5.json:55",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.06699,
+    "prompt_tokens": 175,
+    "completion_tokens": 436
+  },
+  {
+    "id": "reason-math500.jsonl:test/number_theory/737.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 13.47325,
+    "prompt_tokens": 128,
+    "completion_tokens": 748
+  },
+  {
+    "id": "reason-bbh-logic7.json:101",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 15.95368,
+    "prompt_tokens": 245,
+    "completion_tokens": 757
+  },
+  {
+    "id": "reason-gsm8k.jsonl:694",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.94058,
+    "prompt_tokens": 110,
+    "completion_tokens": 265
+  },
+  {
+    "id": "reason-math500.jsonl:test/number_theory/820.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 31.893,
+    "prompt_tokens": 113,
+    "completion_tokens": 1494
+  },
+  {
+    "id": "reason-bbh-logic5.json:78",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.74884,
+    "prompt_tokens": 143,
+    "completion_tokens": 350
+  },
+  {
+    "id": "reason-bbh-logic7.json:40",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 30.27864,
+    "prompt_tokens": 233,
+    "completion_tokens": 1285
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1054",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 4.0953,
+    "prompt_tokens": 112,
+    "completion_tokens": 189
+  },
+  {
+    "id": "reason-math500.jsonl:test/number_theory/928.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 21.04015,
+    "prompt_tokens": 110,
+    "completion_tokens": 915
+  },
+  {
+    "id": "reason-math500.jsonl:test/intermediate_algebra/158.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 18.59303,
+    "prompt_tokens": 107,
+    "completion_tokens": 775
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_SC_402984",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.20621,
+    "prompt_tokens": 77,
+    "completion_tokens": 233
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1014",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 7.53904,
+    "prompt_tokens": 148,
+    "completion_tokens": 383
+  },
+  {
+    "id": "reason-gsm8k.jsonl:597",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.45307,
+    "prompt_tokens": 105,
+    "completion_tokens": 230
+  },
+  {
+    "id": "reason-math500.jsonl:test/geometry/965.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 25.76518,
+    "prompt_tokens": 134,
+    "completion_tokens": 1221
+  },
+  {
+    "id": "reason-math500.jsonl:test/algebra/2430.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 10.81657,
+    "prompt_tokens": 119,
+    "completion_tokens": 576
+  },
+  {
+    "id": "reason-gsm8k.jsonl:298",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": false,
+    "wall_s": 10.00278,
+    "prompt_tokens": 135,
+    "completion_tokens": 351
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_7041143",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 3.64908,
+    "prompt_tokens": 73,
+    "completion_tokens": 133
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_7186358",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 7.00035,
+    "prompt_tokens": 124,
+    "completion_tokens": 132
+  },
+  {
+    "id": "reason-math500.jsonl:test/number_theory/1055.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 19.02408,
+    "prompt_tokens": 157,
+    "completion_tokens": 867
+  },
+  {
+    "id": "reason-bbh-logic7.json:244",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 24.40132,
+    "prompt_tokens": 232,
+    "completion_tokens": 1070
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1140",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 8.09515,
+    "prompt_tokens": 106,
+    "completion_tokens": 352
+  },
+  {
+    "id": "reason-gsm8k.jsonl:288",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 4.56078,
+    "prompt_tokens": 113,
+    "completion_tokens": 159
+  },
+  {
+    "id": "reason-math500.jsonl:test/intermediate_algebra/1930.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 67.38131,
+    "prompt_tokens": 129,
+    "completion_tokens": 2847
+  },
+  {
+    "id": "reason-math500.jsonl:test/algebra/1339.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 7.76589,
+    "prompt_tokens": 97,
+    "completion_tokens": 395
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1071",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 7.92264,
+    "prompt_tokens": 140,
+    "completion_tokens": 318
+  },
+  {
+    "id": "reason-bbh-logic5.json:44",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.8321,
+    "prompt_tokens": 183,
+    "completion_tokens": 435
+  },
+  {
+    "id": "reason-bbh-logic5.json:218",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 7.48402,
+    "prompt_tokens": 187,
+    "completion_tokens": 233
+  },
+  {
+    "id": "reason-bbh-logic5.json:249",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.55919,
+    "prompt_tokens": 182,
+    "completion_tokens": 380
+  },
+  {
+    "id": "reason-math500.jsonl:test/intermediate_algebra/955.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 37.74492,
+    "prompt_tokens": 121,
+    "completion_tokens": 1663
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_7038028",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.9591,
+    "prompt_tokens": 86,
+    "completion_tokens": 259
+  },
+  {
+    "id": "reason-math500.jsonl:test/counting_and_probability/23957.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.75615,
+    "prompt_tokens": 109,
+    "completion_tokens": 276
+  },
+  {
+    "id": "reason-gsm8k.jsonl:856",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 8.5636,
+    "prompt_tokens": 130,
+    "completion_tokens": 339
+  },
+  {
+    "id": "reason-math500.jsonl:test/geometry/229.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 90.02837,
+    "prompt_tokens": 164,
+    "completion_tokens": 3842
+  },
+  {
+    "id": "reason-bbh-logic5.json:116",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 13.15998,
+    "prompt_tokens": 178,
+    "completion_tokens": 419
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_403907",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 16.63993,
+    "prompt_tokens": 90,
+    "completion_tokens": 388
+  },
+  {
+    "id": "reason-math500.jsonl:test/geometry/172.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 37.81402,
+    "prompt_tokens": 138,
+    "completion_tokens": 1449
+  },
+  {
+    "id": "reason-arc-500.json:NYSEDREGENTS_2008_8_9",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.22126,
+    "prompt_tokens": 79,
+    "completion_tokens": 92
+  },
+  {
+    "id": "reason-gsm8k.jsonl:144",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.49552,
+    "prompt_tokens": 190,
+    "completion_tokens": 235
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_7109463",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 8.24456,
+    "prompt_tokens": 74,
+    "completion_tokens": 214
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1284",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 6.92691,
+    "prompt_tokens": 153,
+    "completion_tokens": 281
+  },
+  {
+    "id": "reason-arc-0.json:AKDE&ED_2008_4_19",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.11771,
+    "prompt_tokens": 88,
+    "completion_tokens": 207
+  },
+  {
+    "id": "reason-math500.jsonl:test/precalculus/826.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 19.38384,
+    "prompt_tokens": 134,
+    "completion_tokens": 852
+  },
+  {
+    "id": "reason-gsm8k.jsonl:141",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 4.06259,
+    "prompt_tokens": 97,
+    "completion_tokens": 181
+  },
+  {
+    "id": "reason-math500.jsonl:test/prealgebra/1558.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 10.54353,
+    "prompt_tokens": 121,
+    "completion_tokens": 464
+  },
+  {
+    "id": "reason-gsm8k.jsonl:32",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 3.68749,
+    "prompt_tokens": 98,
+    "completion_tokens": 148
+  },
+  {
+    "id": "reason-math500.jsonl:test/precalculus/989.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 167.70183,
+    "prompt_tokens": 109,
+    "completion_tokens": 6610
+  },
+  {
+    "id": "reason-bbh-logic7.json:168",
+    "suite": "BBH logic",
+    "prompt_tokens": null,
+    "completion_tokens": null
+  },
+  {
+    "id": "reason-gsm8k.jsonl:778",
+    "suite": "GSM8K",
+    "prompt_tokens": null,
+    "completion_tokens": null
+  },
+  {
+    "id": "reason-bbh-logic7.json:168",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 35.1642,
+    "prompt_tokens": 235,
+    "completion_tokens": 1106
+  },
+  {
+    "id": "reason-gsm8k.jsonl:778",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 6.66527,
+    "prompt_tokens": 140,
+    "completion_tokens": 242
+  },
+  {
+    "id": "reason-bbh-logic5.json:144",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 18.92216,
+    "prompt_tokens": 184,
+    "completion_tokens": 668
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_SC_408547",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 11.05712,
+    "prompt_tokens": 108,
+    "completion_tokens": 316
+  },
+  {
+    "id": "reason-bbh-logic7.json:246",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 17.33205,
+    "prompt_tokens": 232,
+    "completion_tokens": 662
+  },
+  {
+    "id": "reason-math500.jsonl:test/intermediate_algebra/1407.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 21.14859,
+    "prompt_tokens": 157,
+    "completion_tokens": 918
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1006",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 6.17684,
+    "prompt_tokens": 166,
+    "completion_tokens": 272
+  },
+  {
+    "id": "reason-math500.jsonl:test/geometry/477.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 11.07348,
+    "prompt_tokens": 97,
+    "completion_tokens": 375
+  },
+  {
+    "id": "reason-bbh-logic5.json:225",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 17.95874,
+    "prompt_tokens": 179,
+    "completion_tokens": 545
+  },
+  {
+    "id": "reason-bbh-logic7.json:45",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 13.33933,
+    "prompt_tokens": 235,
+    "completion_tokens": 533
+  },
+  {
+    "id": "reason-math500.jsonl:test/number_theory/631.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 22.04358,
+    "prompt_tokens": 121,
+    "completion_tokens": 955
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1201",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 6.47804,
+    "prompt_tokens": 104,
+    "completion_tokens": 251
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_410807",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 16.56726,
+    "prompt_tokens": 110,
+    "completion_tokens": 355
+  },
+  {
+    "id": "reason-math500.jsonl:test/counting_and_probability/119.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 16.3379,
+    "prompt_tokens": 90,
+    "completion_tokens": 743
+  },
+  {
+    "id": "reason-bbh-logic5.json:46",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 13.2531,
+    "prompt_tokens": 196,
+    "completion_tokens": 478
+  },
+  {
+    "id": "reason-arc-500.json:VASoL_2009_3_22",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 12.96713,
+    "prompt_tokens": 74,
+    "completion_tokens": 324
+  },
+  {
+    "id": "reason-gsm8k.jsonl:828",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.48993,
+    "prompt_tokens": 101,
+    "completion_tokens": 207
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_7086660",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 4.68099,
+    "prompt_tokens": 110,
+    "completion_tokens": 92
+  },
+  {
+    "id": "reason-arc-500.json:MCAS_2015_5_14",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 4.34945,
+    "prompt_tokens": 80,
+    "completion_tokens": 161
+  },
+  {
+    "id": "reason-arc-500.json:MDSA_2007_8_24",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 11.48756,
+    "prompt_tokens": 115,
+    "completion_tokens": 306
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_400744",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 8.92768,
+    "prompt_tokens": 78,
+    "completion_tokens": 226
+  },
+  {
+    "id": "reason-bbh-logic7.json:98",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 16.20003,
+    "prompt_tokens": 159,
+    "completion_tokens": 640
+  },
+  {
+    "id": "reason-gsm8k.jsonl:808",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.68993,
+    "prompt_tokens": 110,
+    "completion_tokens": 232
+  },
+  {
+    "id": "reason-gsm8k.jsonl:172",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 8.46576,
+    "prompt_tokens": 119,
+    "completion_tokens": 362
+  },
+  {
+    "id": "reason-gsm8k.jsonl:708",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 2.95171,
+    "prompt_tokens": 84,
+    "completion_tokens": 93
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_SC_410971",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.03879,
+    "prompt_tokens": 97,
+    "completion_tokens": 91
+  },
+  {
+    "id": "reason-math500.jsonl:test/precalculus/986.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 12.51031,
+    "prompt_tokens": 235,
+    "completion_tokens": 523
+  },
+  {
+    "id": "reason-math500.jsonl:test/counting_and_probability/765.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 16.44786,
+    "prompt_tokens": 148,
+    "completion_tokens": 730
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_SC_405086",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 4.66525,
+    "prompt_tokens": 67,
+    "completion_tokens": 85
+  },
+  {
+    "id": "reason-math500.jsonl:test/counting_and_probability/25149.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 12.21436,
+    "prompt_tokens": 107,
+    "completion_tokens": 472
+  },
+  {
+    "id": "reason-bbh-logic7.json:214",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 13.01356,
+    "prompt_tokens": 162,
+    "completion_tokens": 469
+  },
+  {
+    "id": "reason-arc-500.json:MDSA_2013_8_20",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 15.54826,
+    "prompt_tokens": 100,
+    "completion_tokens": 387
+  },
+  {
+    "id": "reason-gsm8k.jsonl:837",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.7196,
+    "prompt_tokens": 183,
+    "completion_tokens": 345
+  },
+  {
+    "id": "reason-bbh-logic5.json:110",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 18.96732,
+    "prompt_tokens": 197,
+    "completion_tokens": 706
+  },
+  {
+    "id": "reason-gsm8k.jsonl:460",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.78053,
+    "prompt_tokens": 116,
+    "completion_tokens": 235
+  },
+  {
+    "id": "reason-bbh-logic7.json:190",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 20.22799,
+    "prompt_tokens": 229,
+    "completion_tokens": 794
+  },
+  {
+    "id": "reason-math500.jsonl:test/prealgebra/1743.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 12.16681,
+    "prompt_tokens": 74,
+    "completion_tokens": 534
+  },
+  {
+    "id": "reason-arc-0.json:MCAS_2014_8_20",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 12.2108,
+    "prompt_tokens": 149,
+    "completion_tokens": 246
+  },
+  {
+    "id": "reason-math500.jsonl:test/prealgebra/1640.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 14.90877,
+    "prompt_tokens": 93,
+    "completion_tokens": 540
+  },
+  {
+    "id": "reason-gsm8k.jsonl:424",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 6.08936,
+    "prompt_tokens": 119,
+    "completion_tokens": 218
+  },
+  {
+    "id": "reason-math500.jsonl:test/prealgebra/1353.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 22.24604,
+    "prompt_tokens": 122,
+    "completion_tokens": 854
+  },
+  {
+    "id": "reason-bbh-logic5.json:122",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.4566,
+    "prompt_tokens": 179,
+    "completion_tokens": 253
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_7213343",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.01978,
+    "prompt_tokens": 92,
+    "completion_tokens": 156
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_417117",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.66468,
+    "prompt_tokens": 148,
+    "completion_tokens": 85
+  },
+  {
+    "id": "reason-bbh-logic5.json:3",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 13.78991,
+    "prompt_tokens": 186,
+    "completion_tokens": 420
+  },
+  {
+    "id": "reason-bbh-logic7.json:106",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 32.63054,
+    "prompt_tokens": 251,
+    "completion_tokens": 1182
+  },
+  {
+    "id": "reason-gsm8k.jsonl:132",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.65208,
+    "prompt_tokens": 115,
+    "completion_tokens": 231
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_7139878",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 19.30162,
+    "prompt_tokens": 102,
+    "completion_tokens": 393
+  },
+  {
+    "id": "reason-bbh-logic7.json:193",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 29.06665,
+    "prompt_tokens": 238,
+    "completion_tokens": 1068
+  },
+  {
+    "id": "reason-gsm8k.jsonl:590",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 10.93582,
+    "prompt_tokens": 140,
+    "completion_tokens": 355
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1009",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 13.47996,
+    "prompt_tokens": 140,
+    "completion_tokens": 496
+  },
+  {
+    "id": "reason-gsm8k.jsonl:19",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 8.94795,
+    "prompt_tokens": 122,
+    "completion_tokens": 354
+  },
+  {
+    "id": "reason-bbh-logic7.json:196",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 23.61027,
+    "prompt_tokens": 226,
+    "completion_tokens": 832
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_SC_417677",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 6.23359,
+    "prompt_tokens": 96,
+    "completion_tokens": 157
+  },
+  {
+    "id": "reason-bbh-logic7.json:177",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 33.37588,
+    "prompt_tokens": 238,
+    "completion_tokens": 1030
+  },
+  {
+    "id": "reason-gsm8k.jsonl:478",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.93073,
+    "prompt_tokens": 110,
+    "completion_tokens": 208
+  },
+  {
+    "id": "reason-arc-500.json:NCEOGA_2013_8_57",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 14.5227,
+    "prompt_tokens": 118,
+    "completion_tokens": 284
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_7250058",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 15.26289,
+    "prompt_tokens": 93,
+    "completion_tokens": 464
+  },
+  {
+    "id": "reason-math500.jsonl:test/intermediate_algebra/1350.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": false,
+    "wall_s": 165.26148,
+    "prompt_tokens": 151,
+    "completion_tokens": 5867
+  },
+  {
+    "id": "reason-math500.jsonl:test/prealgebra/1356.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 9.58341,
+    "prompt_tokens": 132,
+    "completion_tokens": 323
+  },
+  {
+    "id": "reason-gsm8k.jsonl:16",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 4.04793,
+    "prompt_tokens": 110,
+    "completion_tokens": 119
+  },
+  {
+    "id": "reason-math500.jsonl:test/algebra/975.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 15.80805,
+    "prompt_tokens": 103,
+    "completion_tokens": 623
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_SC_407400",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 8.51293,
+    "prompt_tokens": 97,
+    "completion_tokens": 178
+  },
+  {
+    "id": "reason-math500.jsonl:test/counting_and_probability/1009.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 8.83624,
+    "prompt_tokens": 121,
+    "completion_tokens": 345
+  },
+  {
+    "id": "reason-bbh-logic7.json:238",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 18.93325,
+    "prompt_tokens": 249,
+    "completion_tokens": 722
+  },
+  {
+    "id": "reason-math500.jsonl:test/geometry/1140.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 25.22524,
+    "prompt_tokens": 112,
+    "completion_tokens": 992
+  },
+  {
+    "id": "reason-bbh-logic7.json:95",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 28.41704,
+    "prompt_tokens": 226,
+    "completion_tokens": 868
+  },
+  {
+    "id": "reason-arc-500.json:MCAS_2016_8_15",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 21.2013,
+    "prompt_tokens": 191,
+    "completion_tokens": 390
+  },
+  {
+    "id": "reason-math500.jsonl:test/precalculus/1313.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 25.99531,
+    "prompt_tokens": 123,
+    "completion_tokens": 972
+  },
+  {
+    "id": "reason-arc-0.json:MCAS_2001_8_4",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 13.96369,
+    "prompt_tokens": 134,
+    "completion_tokens": 301
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1123",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 7.65669,
+    "prompt_tokens": 114,
+    "completion_tokens": 249
+  },
+  {
+    "id": "reason-bbh-logic7.json:206",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 51.9368,
+    "prompt_tokens": 220,
+    "completion_tokens": 1506
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_7017938",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 26.29818,
+    "prompt_tokens": 89,
+    "completion_tokens": 500
+  },
+  {
+    "id": "reason-math500.jsonl:test/algebra/776.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.37591,
+    "prompt_tokens": 115,
+    "completion_tokens": 245
+  },
+  {
+    "id": "reason-bbh-logic5.json:246",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 11.25487,
+    "prompt_tokens": 201,
+    "completion_tokens": 326
+  },
+  {
+    "id": "reason-bbh-logic7.json:15",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 21.98363,
+    "prompt_tokens": 247,
+    "completion_tokens": 725
+  },
+  {
+    "id": "reason-gsm8k.jsonl:989",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 6.53903,
+    "prompt_tokens": 93,
+    "completion_tokens": 243
+  },
+  {
+    "id": "reason-bbh-logic5.json:234",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 10.49419,
+    "prompt_tokens": 182,
+    "completion_tokens": 369
+  },
+  {
+    "id": "reason-gsm8k.jsonl:1172",
+    "suite": "GSM8K",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 6.56167,
+    "prompt_tokens": 138,
+    "completion_tokens": 226
+  },
+  {
+    "id": "reason-math500.jsonl:test/algebra/686.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 34.61469,
+    "prompt_tokens": 112,
+    "completion_tokens": 1128
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_7212678",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 4.36369,
+    "prompt_tokens": 113,
+    "completion_tokens": 117
+  },
+  {
+    "id": "reason-arc-500.json:Mercury_SC_407417",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 5.64194,
+    "prompt_tokens": 71,
+    "completion_tokens": 147
+  },
+  {
+    "id": "reason-bbh-logic5.json:106",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 16.93257,
+    "prompt_tokens": 187,
+    "completion_tokens": 536
+  },
+  {
+    "id": "reason-arc-0.json:Mercury_SC_409171",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 7.06262,
+    "prompt_tokens": 112,
+    "completion_tokens": 100
+  },
+  {
+    "id": "reason-arc-0.json:AKDE&ED_2008_4_25",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 7.99929,
+    "prompt_tokens": 83,
+    "completion_tokens": 229
+  },
+  {
+    "id": "reason-bbh-logic5.json:222",
+    "suite": "BBH logic",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 12.97356,
+    "prompt_tokens": 195,
+    "completion_tokens": 428
+  },
+  {
+    "id": "reason-math500.jsonl:test/precalculus/675.json",
+    "suite": "MATH-500",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 19.974,
+    "prompt_tokens": 162,
+    "completion_tokens": 745
+  },
+  {
+    "id": "reason-arc-0.json:MCAS_2006_9_44",
+    "suite": "ARC-Challenge",
+    "finish_reason": "stop",
+    "correct": true,
+    "wall_s": 19.4245,
+    "prompt_tokens": 145,
+    "completion_tokens": 572
+  }
+]

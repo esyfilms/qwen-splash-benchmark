@@ -1,0 +1,12 @@
+order_id,channel,gross_sgd,status
+A01,web,120,paid
+A02,store,65,paid
+A01,web,120,paid
+A03,web,40,refunded
+A04,store,35,paid
+A05,web,,paid
+A06,web,80,paid
+A07,store,15,pending
+A08,web,20,paid
+A09,store,50,paid
+A10,store,25,paid

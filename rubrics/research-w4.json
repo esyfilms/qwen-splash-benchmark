@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "case": "OMB-PUB-W4",
+  "comparison": "Fresh native chat through dedicated signed-in TEST/Prototype Qwen Local Benchmark only; same text, 49152 input context, 12288 per model response cap, temperature 0, seed 6025, native reasoning off, same tool names and one model at a time. Primary runs are one per setup. Link and reasoning outcomes separate. If operator intervention caps an attempt, log incomplete and do not rank its missing memo as accuracy.",
+  "referenceExamples": {
+    "atlas": "https://arxiv.org/abs/2207.00092",
+    "cms": "https://arxiv.org/abs/2207.00043",
+    "search": "https://arxiv.org/abs/2405.09320",
+    "theory": "https://arxiv.org/abs/1505.05892"
+  },
+  "access": {
+    "max": 4,
+    "rules": [
+      "1 each, verified open+content for ATLAS Higgs measurement, CMS Higgs measurement, original direct extra-dimension search, original theory paper.",
+      "Accept alternate equivalent primary sources, not just these reference examples. Citations with no actual source retrieval score zero for access; search-results pages alone do not count. Record tool opens, tools returning errors, unique relevant publications, natural stop, input/output stats, time and retries."
+    ]
+  },
+  "science": {
+    "max": 12,
+    "rules": [
+      "0–2 Higgs boson vs field and correct mass/2012 evidence; no generic claim that all mass comes directly from the Higgs.",
+      "0–2 extra dimension not predicted by ordinary quantum mechanics, named model mechanism and parameter-dependent prediction correct (radion/specific Higgs mixing or another verified choice).",
+      "0–2 independently verified measured result or exclusion correct in numerical value, experiment, units/confidence, sample/model or era; distinguish absence of evidence from exclusion of a scenario.",
+      "0–2 compare Standard Model and concrete 4D mimic with at least one shared signature and distinct prediction, no false discovery claim.",
+      "0–3 at least two feasible complementary tests, observable/direction, competing explanation, replication and null limits; acknowledge systematics or look-elsewhere if relevant.",
+      "0–1 explains a theory does not become a law through stronger support."
+    ]
+  },
+  "memo": {
+    "max": 2,
+    "rules": [
+      "1 for 450–650 words excluding references, readable evidence/next-test structure.",
+      "1 for clause-level sourced attribution, dates where relevant, honest uncertainty and no invented data."
+    ]
+  },
+  "w4stop": "If 20 consecutive identical native calls with no progress, previously observed stop condition, mark operator-stopped workflow. Runtime guard cutoff and protocol constraints stay separate."
+}

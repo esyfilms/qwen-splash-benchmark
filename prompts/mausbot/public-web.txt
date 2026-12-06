@@ -1,0 +1,2 @@
+OMB-PUB-W1
+Use only the actual MausBot browser to open and read each specified public page. No sign-in, no writing, no other bot. Page A: https://docs.openmausbot.com/docs/providers/gateway . Report its exact heading and its example localhost port. Page B: https://www.w3.org/WAI/tutorials/images/informative/ . Report its exact heading and summarize the guidance in one specific sentence. Give the exact source URL for each. If an open or read fails, report that explicitly and do not answer that part from memory.

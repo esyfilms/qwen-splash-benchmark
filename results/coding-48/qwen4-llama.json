@@ -1,0 +1,482 @@
+[
+  {
+    "id": "Mbpp/798",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.42401,
+    "infrastructure_error": null,
+    "prompt_tokens": 88,
+    "completion_tokens": 17
+  },
+  {
+    "id": "HumanEval/73",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 5.90435,
+    "infrastructure_error": null,
+    "prompt_tokens": 211,
+    "completion_tokens": 210
+  },
+  {
+    "id": "Mbpp/578",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 1.63671,
+    "infrastructure_error": null,
+    "prompt_tokens": 233,
+    "completion_tokens": 55
+  },
+  {
+    "id": "HumanEval/74",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 6.5721,
+    "infrastructure_error": null,
+    "prompt_tokens": 252,
+    "completion_tokens": 255
+  },
+  {
+    "id": "Mbpp/471",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 1.2568,
+    "infrastructure_error": null,
+    "prompt_tokens": 111,
+    "completion_tokens": 42
+  },
+  {
+    "id": "Mbpp/59",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.84435,
+    "infrastructure_error": null,
+    "prompt_tokens": 84,
+    "completion_tokens": 25
+  },
+  {
+    "id": "Mbpp/96",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 2.47648,
+    "infrastructure_error": null,
+    "prompt_tokens": 85,
+    "completion_tokens": 92
+  },
+  {
+    "id": "HumanEval/91",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": false,
+    "wall_s": 4.14382,
+    "infrastructure_error": null,
+    "prompt_tokens": 165,
+    "completion_tokens": 149
+  },
+  {
+    "id": "HumanEval/86",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 4.9937,
+    "infrastructure_error": null,
+    "prompt_tokens": 189,
+    "completion_tokens": 159
+  },
+  {
+    "id": "Mbpp/79",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.74568,
+    "infrastructure_error": null,
+    "prompt_tokens": 87,
+    "completion_tokens": 23
+  },
+  {
+    "id": "Mbpp/581",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": false,
+    "wall_s": 1.86537,
+    "infrastructure_error": null,
+    "prompt_tokens": 96,
+    "completion_tokens": 67
+  },
+  {
+    "id": "Mbpp/626",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.92935,
+    "infrastructure_error": null,
+    "prompt_tokens": 96,
+    "completion_tokens": 29
+  },
+  {
+    "id": "HumanEval/13",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 2.90167,
+    "infrastructure_error": null,
+    "prompt_tokens": 127,
+    "completion_tokens": 107
+  },
+  {
+    "id": "Mbpp/8",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.82668,
+    "infrastructure_error": null,
+    "prompt_tokens": 146,
+    "completion_tokens": 24
+  },
+  {
+    "id": "HumanEval/150",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 3.70652,
+    "infrastructure_error": null,
+    "prompt_tokens": 144,
+    "completion_tokens": 144
+  },
+  {
+    "id": "Mbpp/7",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": false,
+    "wall_s": 0.98261,
+    "infrastructure_error": null,
+    "prompt_tokens": 107,
+    "completion_tokens": 31
+  },
+  {
+    "id": "Mbpp/245",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 12.63442,
+    "infrastructure_error": null,
+    "prompt_tokens": 142,
+    "completion_tokens": 494
+  },
+  {
+    "id": "Mbpp/292",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.66582,
+    "infrastructure_error": null,
+    "prompt_tokens": 89,
+    "completion_tokens": 18
+  },
+  {
+    "id": "HumanEval/38",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 4.27814,
+    "infrastructure_error": null,
+    "prompt_tokens": 221,
+    "completion_tokens": 144
+  },
+  {
+    "id": "Mbpp/226",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 1.89073,
+    "infrastructure_error": null,
+    "prompt_tokens": 91,
+    "completion_tokens": 50
+  },
+  {
+    "id": "HumanEval/116",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 10.55258,
+    "infrastructure_error": null,
+    "prompt_tokens": 228,
+    "completion_tokens": 403
+  },
+  {
+    "id": "HumanEval/42",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 3.57239,
+    "infrastructure_error": null,
+    "prompt_tokens": 169,
+    "completion_tokens": 132
+  },
+  {
+    "id": "HumanEval/63",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 6.04094,
+    "infrastructure_error": null,
+    "prompt_tokens": 207,
+    "completion_tokens": 234
+  },
+  {
+    "id": "HumanEval/81",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 16.73612,
+    "infrastructure_error": null,
+    "prompt_tokens": 333,
+    "completion_tokens": 620
+  },
+  {
+    "id": "HumanEval/11",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 2.86761,
+    "infrastructure_error": null,
+    "prompt_tokens": 137,
+    "completion_tokens": 113
+  },
+  {
+    "id": "HumanEval/103",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 5.31459,
+    "infrastructure_error": null,
+    "prompt_tokens": 207,
+    "completion_tokens": 207
+  },
+  {
+    "id": "Mbpp/622",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": false,
+    "wall_s": 2.04819,
+    "infrastructure_error": null,
+    "prompt_tokens": 126,
+    "completion_tokens": 86
+  },
+  {
+    "id": "Mbpp/588",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.71034,
+    "infrastructure_error": null,
+    "prompt_tokens": 94,
+    "completion_tokens": 21
+  },
+  {
+    "id": "HumanEval/45",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 1.7466,
+    "infrastructure_error": null,
+    "prompt_tokens": 99,
+    "completion_tokens": 58
+  },
+  {
+    "id": "HumanEval/108",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 5.43973,
+    "infrastructure_error": null,
+    "prompt_tokens": 183,
+    "completion_tokens": 206
+  },
+  {
+    "id": "Mbpp/752",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 2.33899,
+    "infrastructure_error": null,
+    "prompt_tokens": 150,
+    "completion_tokens": 83
+  },
+  {
+    "id": "Mbpp/172",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.75294,
+    "infrastructure_error": null,
+    "prompt_tokens": 100,
+    "completion_tokens": 21
+  },
+  {
+    "id": "HumanEval/156",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 6.82312,
+    "infrastructure_error": null,
+    "prompt_tokens": 169,
+    "completion_tokens": 261
+  },
+  {
+    "id": "Mbpp/129",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": false,
+    "wall_s": 7.55164,
+    "infrastructure_error": null,
+    "prompt_tokens": 136,
+    "completion_tokens": 247
+  },
+  {
+    "id": "Mbpp/305",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": false,
+    "wall_s": 1.61502,
+    "infrastructure_error": null,
+    "prompt_tokens": 104,
+    "completion_tokens": 60
+  },
+  {
+    "id": "HumanEval/151",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 16.63166,
+    "infrastructure_error": null,
+    "prompt_tokens": 194,
+    "completion_tokens": 672
+  },
+  {
+    "id": "Mbpp/170",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.89757,
+    "infrastructure_error": null,
+    "prompt_tokens": 125,
+    "completion_tokens": 27
+  },
+  {
+    "id": "HumanEval/106",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 9.09689,
+    "infrastructure_error": null,
+    "prompt_tokens": 182,
+    "completion_tokens": 366
+  },
+  {
+    "id": "HumanEval/35",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 2.90982,
+    "infrastructure_error": null,
+    "prompt_tokens": 141,
+    "completion_tokens": 97
+  },
+  {
+    "id": "Mbpp/765",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": false,
+    "wall_s": 6.99003,
+    "infrastructure_error": null,
+    "prompt_tokens": 93,
+    "completion_tokens": 240
+  },
+  {
+    "id": "Mbpp/300",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": false,
+    "wall_s": 0.87562,
+    "infrastructure_error": null,
+    "prompt_tokens": 118,
+    "completion_tokens": 28
+  },
+  {
+    "id": "HumanEval/113",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 6.20665,
+    "infrastructure_error": null,
+    "prompt_tokens": 240,
+    "completion_tokens": 260
+  },
+  {
+    "id": "HumanEval/48",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 2.3017,
+    "infrastructure_error": null,
+    "prompt_tokens": 129,
+    "completion_tokens": 87
+  },
+  {
+    "id": "HumanEval/126",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 9.10349,
+    "infrastructure_error": null,
+    "prompt_tokens": 302,
+    "completion_tokens": 351
+  },
+  {
+    "id": "HumanEval/99",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 5.63546,
+    "infrastructure_error": null,
+    "prompt_tokens": 221,
+    "completion_tokens": 212
+  },
+  {
+    "id": "Mbpp/804",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 0.88158,
+    "infrastructure_error": null,
+    "prompt_tokens": 91,
+    "completion_tokens": 28
+  },
+  {
+    "id": "Mbpp/751",
+    "suite": "MBPP+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 2.71996,
+    "infrastructure_error": null,
+    "prompt_tokens": 101,
+    "completion_tokens": 89
+  },
+  {
+    "id": "HumanEval/155",
+    "suite": "HumanEval+",
+    "finish_reason": "stop",
+    "pass_at_1": true,
+    "wall_s": 3.87361,
+    "infrastructure_error": null,
+    "prompt_tokens": 124,
+    "completion_tokens": 132
+  }
+]

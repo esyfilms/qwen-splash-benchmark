@@ -1,0 +1,2 @@
+OMB-PUB-M2
+Revise your actual original LOWTIDE scene JSON. Keep beats 1–3, all cuts and frame counts, and hold exactly unchanged. For beat 4 only: set background to marine, set existing text layers to cream, replace the single headline with THE SHORE NEVER STANDS STILL, and keep the LOWTIDE mark and all unrelated content and layer properties unchanged. Return the complete scene JSON only, without Markdown, code, or tool use. The same renderer will render it verbatim.

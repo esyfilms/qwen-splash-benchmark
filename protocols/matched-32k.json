@@ -1,0 +1,20 @@
+{
+  "context": 32768,
+  "requested_caps": {
+    "reason": 24576,
+    "code": 24576,
+    "context": 768,
+    "agent": 12288,
+    "agent_expanded": 12288,
+    "motion": 24576,
+    "speed": 1024,
+    "hardware_short": 1024,
+    "hardware_sustained": 2048,
+    "live_site": 24576,
+    "live_motion": 24576,
+    "live_tool": 12288
+  },
+  "launch_per_phase": true,
+  "reason_not_repeated": "all three reason phases already produced observations; audit independently",
+  "hardware_not_repeated": "unchanged; score that lane as capacity and actual stress measurements, not quality"
+}

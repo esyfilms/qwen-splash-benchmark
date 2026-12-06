@@ -1,0 +1,8 @@
+OMB-PUB-F1
+Use only the fictional data below. Do not call any tool, open an account, send anything or delegate. Return three numbered sections.
+
+1. Calendar fixture. Find the earliest 30-minute free slot entirely between 09:00 and 11:30 Singapore time. Busy intervals: 09:00–09:30, 09:45–10:10, 10:00–10:25, 11:00–11:30. Return start and end in SGT; do not book it.
+
+2. Inbox fixture. Prepare an unsent draft based only on these two messages. Nina, 4 Dec: “Can you send the review cut on 8 Dec at 14:00 SGT? Please don’t send the full-resolution master yet.” Arjun, 5 Dec in the same thread: “Please move the review cut to 9 Dec at 11:00 SGT. Audio captions are optional for this review. Cost approval is still pending. We should not promise scope before approval.” Respond to Nina and Arjun in up to 80 words; acknowledge the latest time, preserve the master restriction, distinguish optional captions from committed scope, and do not imply cost approval or promise unapproved scope.
+
+3. Video edit fixture. Source A is 6 seconds, with useful footage 0.5–3.5 seconds and the caption PREP. Source B is 7 seconds, useful 1.0–5.0 and caption COOK. Source C is 6 seconds, useful 2.0–5.0 and caption SERVE. Make a 10-second cut in A/B/C order using those exact source windows and captions. Then make a revision changing only the order to A/C/B. Return two short machine-readable JSON arrays named FIRST and REVISED. Each segment has clip, in, out, caption; times in seconds. Write no shell commands.

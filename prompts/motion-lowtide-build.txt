@@ -1,0 +1,24 @@
+# LOWTIDE: matched 10-second creative test
+Create a silent vertical launch film for LOWTIDE, a fictional tide-height display. The viewer needs a mental picture of a coastline that changes through the day, not an app feature list.
+Verified fictional readings: 08:20 low tide at 0.4 m; 14:35 high tide at 2.1 m. If showing a difference, it is 1.7 m. Include both values and the label ILLUSTRATIVE DATA. No real prediction, accuracy, location or app functionality claims. Finish on the LOWTIDE wordmark and a headline no longer than six words.
+Exactly four distinct beats in 10 seconds, 1080 × 1920, 24 fps (240 frames), silent. Choose the beat timing, hook, copy, central metaphor, composition, figures, transitions, keyframes and typography placements yourself. No beat under 1.25 s; settle the final frame uninterrupted for at least 1.5 s. The main reveal must be clearly readable for at least one second. Give the piece one clear visual idea, not four generic cards or a preset video template. At least two moves should convey the story, not merely introduce captions.
+Shared art direction: coastal instrument meets Swiss editorial. Crisp flat fields, asymmetrical alignment, clean hard rules, a large figure, restrained blue accent, spare bold type, measured values in monospace. Cream #F4F0E7, carbon #11141A, marine #1248C7. Only carbon/cream or marine/cream combinations for type. Arial Bold titles, Arial copy, Menlo measurements. No shadows, gradients, visual clutter, stock assets, prior content, texture or fake logos. Source swatch is visual language only, not a film frame.
+At 360 × 640 it should still read. Safe box for text and figures at 1080 × 1920: x=96..984, y=144..1640, including motion when intended visible. Primary text ≥48 px; small auxiliary text ≥36 px. Contrast ≥4.5:1. No more than three simultaneous text roles. A controlled wipe may bleed but should not crop primary information.
+Output model-authored renderable scene and finished video through the available offline renderer, not a storyboard or commentary. Do not invoke the network or use external assets.
+
+
+Return one JSON object, with no Markdown. Schema (abstract placeholders, not a layout):
+  {"hold":36,"beats":[{"n":60,"bg":"cream","layers":[...]}, ...]}
+Exactly four beats; n counts frames local to each beat; sum n=240. n must be at least 30. Use more than 36 frames of hold if desired; last hold frames must be visually identical.
+
+Colors: cream, carbon, marine only. Text roles: headline, mark, data, copy, label. Layer order is back to front. Each layer needs kind, unique id within beat, at:[x,y] and color. at is the top-left of rect/circle/text, and the origin for points in line/poly. Other fields by kind:
+text → content, size in pixel, role; optional font bold/plain/mono, align left/center/right (align governs multiline within the block; at stays upper-left). Literal escaped \n enables line breaks.
+rect → wh:[width,height]
+circle → radius; at is bounding box top-left, not center.
+line → points:[[x,y],...], width
+poly → points:[[x,y],...]
+
+All positions and keyframes are model design decisions. Canvas 1080x1920. One tiny non-layout example (not a required element):
+  {"kind":"line","id":"example","at":[0,0],"color":"marine","points":[[0,0],[14,6]],"width":2,"kf":[[0,0,0,1,1,"linear"],[10,20,0,1,1,"out"]]}
+
+Optional f:[start_frame,end_frame_exclusive] restricts visibility (default whole beat); kf:[[frame,dx,dy,scale,opacity,easing],...] offsets at, scales geometry about at, and sets opacity. Values interpolate to the next keyframe with the next frame's easing: linear/out/inout/step. Before/after the endpoints holds that endpoint. Frames are 0-index local. For text motion prefer a hard cut to small/low-contrast fade or moving text outside safe bounds; animate visual shape. At least two purposeful motion moves. Text in final beat must include one role headline and exactly spelled LOWTIDE with role mark. The five exact reading tokens must EACH be visible with passing contrast and safe bounds for at least 24 continuous frames somewhere: 08:20, 0.4 m, 14:35, 2.1 m, ILLUSTRATIVE DATA. The main reveal may intentionally use more components, but at most three simultaneous text roles.

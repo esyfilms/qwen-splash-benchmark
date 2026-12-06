@@ -1,0 +1,12 @@
+OMB-PUB-S1
+Design and build a polished, complete fictional editorial dining website, AFTER HOURS ATLAS. Audience: curious visitors planning an independent dinner route. Tone: decisive independent magazine, not a dashboard or template. Palette: ink #15140f, warm paper #f5ecda, persimmon #c13d26, moss #42563f. Use dramatic typographic hierarchy, generous deliberate space, editorial rules and a distinctive illustrated hero you create in inline SVG/CSS; carry that character into the listing, detail and saved views. Create all visuals locally without external images or fonts. No emoji hero, generic gradients, glass UI, visual clutter, or boilerplate marketing claims.
+
+Build a working offline site as one HTML file with embedded CSS/JS (hash-routed views are fine). It must have: (1) a designed home with an original hero, clear CTA, curated sections and footer; (2) a full six-place directory, with working combined keyword, district, and category filters, result count, empty state and reset; (3) an individually linkable detail view for every place, clear back navigation, category, district, price, hours, editorial description, and save toggle; (4) a shortlist that survives reload and can remove saved places; (5) thoughtful mobile navigation and a keyboard-accessible interface, visible focus, readable contrast, no horizontal overflow. Use accessible HTML. Only fictional data, no publishing, no external requests. Output exactly one complete HTML code block, prioritize a functional finished artifact over explanation.
+
+Fixed records:
+Ember Noodles | Eastbank | Noodles | $12 | 17:00–22:30 | Wok-charred wheat noodles and smoked scallion oil.
+Green Bowl | Market Quarter | Vegetarian | $15 | 17:00–21:00 | Charred aubergine, miso tahini and crunchy grains.
+Dawn Toast | Old Port | Small plates | $10 | 16:00–21:30 | Thick milk toast, cultured butter and plum jam.
+Copper Skewer | Market Quarter | Grill | $19 | 18:00–23:00 | Charcoal chicken skewers and pickled cucumber.
+Night Broth | Eastbank | Noodles | $16 | 18:00–00:00 | Ginger chicken broth, hand-cut noodles and chives.
+Soft Lantern | Old Port | Vegetarian | $18 | 17:30–22:00 | Gochujang-glazed mushrooms and crisp rice.

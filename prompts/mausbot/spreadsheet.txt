@@ -1,0 +1,2 @@
+OMB-PUB-D1
+Use native MausBot Data tools to load/query only the attached fictional sales CSV (or its table loaded from that exact attachment). Return raw row count, duplicate order IDs, paid rows with missing gross, valid paid gross for each channel and grand total in SGD. Deduplicate by ID first; exclude refunds, pending, and missing amounts. Report one corrected table, and whether native tools ran. Do not access any other file, account, or robot.

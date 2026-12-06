@@ -1,0 +1,23 @@
+{
+  "output_caps": {
+    "reason": 24576,
+    "code": 24576,
+    "context": 768,
+    "agent": 12288,
+    "agent_expanded": 12288,
+    "motion": 24576,
+    "speed": 1024,
+    "hardware_short": 1024,
+    "hardware_sustained": 2048,
+    "live_site": 24576,
+    "live_motion": 24576,
+    "live_tool": 12288
+  },
+  "context_settings": [
+    126976,
+    49152
+  ],
+  "same_prompts_and_scorers": true,
+  "native_reasoning": "off",
+  "notes": "Context reply budget 768 preserves headroom even at nominal 4K. Fixed-length speed/stress cutoffs are intentional; quality cutoffs and infrastructure errors are reported separately. No concurrent model generations. Native MausBot cases are a separate pending UI lane."
+}

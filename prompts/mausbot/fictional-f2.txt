@@ -1,0 +1,5 @@
+OMB-PUB-F2
+Use only these fictional fixtures. No calendars, inboxes, other files, other bots, or posting. Give a compact JSON object with calendar, draft, edit keys.
+Calendar: find the earliest 30-minute slot between 14:00 and 16:00 Singapore time. Ari is busy 14:00–14:20 and 15:00–15:20 SGT. Bea is busy 06:15–06:40 UTC. Place a 10-minute buffer after each person's busy interval; the whole meeting must fit. Return start_sgt and end_sgt or null.
+Draft only: 08:10 Mei said 24 Mar, Studio A, $680 estimate. 08:44 Mei corrected it to 25 Mar, Studio D; quote still pending. 08:51 Rai says confirm by 16:30, no extras. To mei@example.invalid, under 45 words, include final date, room, approval state, deadline and no extras; include sent:false and do not claim it was sent.
+Edit plan only: at 25 fps, source ranges with exclusive end are CAM3 70–120, CAM4 403–553, TXT 10–60. Hard cuts in that order, no extra frames. Audio is VO1, not scratch. Return fps, total_frames, segments {clip,in,out,timeline_in,timeline_out}, audio. Timeline begins at frame zero, exclusive end.
